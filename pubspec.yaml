@@ -6,6 +6,8 @@ environment:
 # Это корневой pubspec для workspace
 # Зависимости будут в подпапках
 
+dev_dependencies:
+  melos: ^6.0.0 # Добавляем Melos как зависимость
 # Указываем, что это workspace для melos
 workspace:
   - apps/*
