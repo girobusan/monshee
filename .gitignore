@@ -1,0 +1,19 @@
+# IDEs and Tools
+.idea/
+.vscode/
+*.iml
+
+# Dependencies and Build
+.dart_tool/
+.pub/
+build/
+.packages
+
+# Platform Specific
+.gradle/
+android/local.properties
+ios/DerivedData/
+
+# Environment
+.env*
+
