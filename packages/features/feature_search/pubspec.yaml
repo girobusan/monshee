@@ -1,0 +1,25 @@
+name: feature_search
+version: 0.1.0
+publish_to: none
+description: Search feature
+resolution: workspace
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+    path: ../../core
+  core_ui:
+    path: ../../core_ui
+  feature_navigation:
+    path: ../feature_navigation
+  flutter_riverpod: ^2.3.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0

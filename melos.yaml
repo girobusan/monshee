@@ -1,0 +1,31 @@
+name: knowledge_base_app
+packages:
+  - apps/**
+  - packages/**
+
+scripts:
+  analyze:
+    run: |
+      melos exec -c 1 -- \
+        dart analyze --fatal-infos .
+    description: Run analyzer in all packages
+
+  format:
+    run: melos exec -c 6 -- dart format . lib
+    description: Format code in all packages
+
+  get:
+    run: melos exec -c 1 -- pub get
+    description: Run pub get in all packages
+
+  upgrade:
+    run: melos exec -c 1 -- pub upgrade
+    description: Upgrade dependencies in all packages
+
+  clean:
+    run: melos exec -c 6 -- dart pub cache clean && rm -rf .dart_tool build pubspec.lock
+    description: Clean cache and build files
+
+  build_runner:
+    run: melos exec -c 1 -- dart run build_runner build --delete-conflicting-outputs
+    description: Run build_runner in all packages

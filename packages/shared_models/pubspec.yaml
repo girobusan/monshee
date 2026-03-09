@@ -1,0 +1,18 @@
+name: shared_models
+version: 0.1.0
+publish_to: none
+description: Shared models
+resolution: workspace
+
+environment:
+  sdk: "^3.11.0"
+
+dependencies:
+  equatable: ^2.0.5
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  test: ^1.24.0

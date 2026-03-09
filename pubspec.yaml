@@ -1,0 +1,12 @@
+name: monshee
+publish_to: none
+environment:
+  sdk: "^3.11.0"
+
+# Это корневой pubspec для workspace
+# Зависимости будут в подпапках
+
+# Указываем, что это workspace для melos
+workspace:
+  - apps/*
+  - packages/*
