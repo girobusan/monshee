@@ -16,4 +16,5 @@ ios/DerivedData/
 
 # Environment
 .env*
+tree.txt
 
